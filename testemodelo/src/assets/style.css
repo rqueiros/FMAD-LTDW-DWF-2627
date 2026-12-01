@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #101827; color: #e8edf5; font: 16px system-ui, sans-serif; }
+#app { max-width: 800px; margin: 0 auto; padding: 24px; }
+header { border-bottom: 1px solid #334155; padding-bottom: 16px; }
+h1 { font-size: 26px; margin: 0 0 14px; }
+h2 { font-size: 22px; margin: 18px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 6px; }
+nav { display: flex; gap: 12px; }
+nav a { color: #a9b8ce; text-decoration: none; padding: 8px 14px; border-radius: 7px; }
+nav a.router-link-exact-active { background: #26364b; color: #a3e635; }
+.challenge, .results { background: #1b2739; border: 1px solid #334155; border-radius: 10px; padding: 16px; margin: 10px 0; }
+.challenge p { margin: 6px 0 10px; color: #a9b8ce; }
+input { background: #101827; border: 1px solid #52647b; border-radius: 6px; padding: 9px 12px; color: #fff; font: inherit; max-width: 65%; }
+button { background: #a3e635; color: #17230a; border: 0; border-radius: 6px; padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer; margin-left: 8px; }
+.unlocked { color: #a3e635; font-weight: 700; }
+.results { text-align: center; padding: 30px 16px; }
+.score { color: #a3e635; font-size: 42px; font-weight: 750; margin: 12px 0; }

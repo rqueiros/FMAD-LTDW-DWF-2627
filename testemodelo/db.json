@@ -1,0 +1,25 @@
+{
+  "challenges": [
+    {
+      "id": "1",
+      "name": "O cofre secreto",
+      "code": "1234",
+      "points": 20,
+      "unlocked": true
+    },
+    {
+      "id": "2",
+      "name": "A porta digital",
+      "code": "5678",
+      "points": 30,
+      "unlocked": true
+    },
+    {
+      "id": "3",
+      "name": "O servidor central",
+      "code": "9012",
+      "points": 50,
+      "unlocked": true
+    }
+  ]
+}
